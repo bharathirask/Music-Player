@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="player">
+
+    <!-- Album -->
+    <div class="album">
+        <img src="music.png" alt="Album Art">
+    </div>
+
+    <!-- Song Info -->
+    <div class="song-info">
+        <h2>Pirai Thedum</h2>
+        <p>G.V.Prakash</p>
+    </div>
+
+    <!-- Progress -->
+    <div class="progress-container">
+        <div class="progress"></div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button class="icon">⏮</button>
+
+        <!-- CSS Toggle Play / Pause -->
+        <input type="checkbox" id="play">
+        <label for="play" class="play-btn"></label>
+
+        <button class="icon">⏭</button>
+    </div>
+
+    <!-- Like -->
+    <div class="like">
+        <input type="checkbox" id="like">
+        <label for="like">♥</label>
+    </div>
+
+    <!-- Queue -->
+    <div class="queue">
+        <h3>Up Next</h3>
+        <ul>
+            <li class="active">Pirai Thedum – G.V.Prakash</li>
+            <li>Therkku Cheemayile</li>
+            <li>Leo song</li>
+            <li>Chilla chilla</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
